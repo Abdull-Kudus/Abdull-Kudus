@@ -33,9 +33,26 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <a href="https://credit-score-4a1w-wheat.vercel.app/">Live</a> · <a href="https://github.com/Abdull-Kudus/Credit-Score">Code</a>
     </td>
     <td width="33%" valign="top">
+      <b><a href="https://ng-business-revenue-api.onrender.com/docs">Revenue Estimator</a></b><br/>
+      <sub>Estimates monthly revenue per worker for informal Nigerian businesses from 12 quick questions.</sub><br/>
+      <a href="https://ng-business-revenue-api.onrender.com/docs">Live</a> · <a href="https://github.com/Abdull-Kudus/linear_regression_model">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <b><a href="https://fitsync-app.vercel.app">FitSync</a></b><br/>
+      <sub>Gym management platform: members, staff, payments and analytics for gyms in Addis Ababa.</sub><br/>
+      <a href="https://fitsync-app.vercel.app">Live</a> · <a href="https://github.com/Abdull-Kudus/fitsync">Code</a>
+    </td>
+    <td width="33%" valign="top">
       <b><a href="https://www.bayanlux.com/">Bayanlux</a></b><br/>
       <sub>Real estate property management software.</sub><br/>
       <a href="https://www.bayanlux.com/">Live</a>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://carllabs.cc/">Carllabs</a></b><br/>
+      <sub>A research and development lab.</sub><br/>
+      <a href="https://carllabs.cc/">Live</a>
     </td>
   </tr>
   <tr>
@@ -57,9 +74,9 @@ However, what truly sets me apart is my innate desire to solve complex problems 
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <b><a href="https://carllabs.cc/">Carllabs</a></b><br/>
-      <sub>A research and development lab.</sub><br/>
-      <a href="https://carllabs.cc/">Live</a>
+      <b><a href="https://github.com/Abdull-Kudus/task_mate">Task Mate</a></b><br/>
+      <sub>Offline-first Flutter task manager with SLA tracking for teams.</sub><br/>
+      <a href="https://github.com/Abdull-Kudus/task_mate">Code</a>
     </td>
     <td width="33%"></td>
     <td width="33%"></td>
