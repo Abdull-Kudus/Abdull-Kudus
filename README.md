@@ -28,17 +28,22 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <a href="https://akuafo-voice.onrender.com">Live</a> · <a href="https://github.com/Abdull-Kudus/akuafo-voice">Code</a>
     </td>
     <td width="33%" valign="top">
+      <b><a href="https://rag-finreg.onrender.com">FinReg RAG</a></b><br/>
+      <sub>Ask Bank of Ghana and National Bank of Rwanda regulations; every answer cites the exact page. FastAPI, pgvector.</sub><br/>
+      <a href="https://rag-finreg.onrender.com">Live</a> · <a href="https://github.com/Abdull-Kudus/rag-finreg">Code</a>
+    </td>
+    <td width="33%" valign="top">
       <b><a href="https://credit-score-4a1w-wheat.vercel.app/">Credit Score</a></b><br/>
       <sub>Credit scores from Mobile Money transactions for informal workers and small businesses.</sub><br/>
       <a href="https://credit-score-4a1w-wheat.vercel.app/">Live</a> · <a href="https://github.com/Abdull-Kudus/Credit-Score">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <b><a href="https://ng-business-revenue-api.onrender.com/docs">Revenue Estimator</a></b><br/>
       <sub>Estimates monthly revenue per worker for informal Nigerian businesses from 12 quick questions.</sub><br/>
       <a href="https://ng-business-revenue-api.onrender.com/docs">Live</a> · <a href="https://github.com/Abdull-Kudus/linear_regression_model">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <b><a href="https://fitsync-frontend-zcz8.onrender.com/">FitSync</a></b><br/>
       <sub>Gym management platform: members, staff, payments and analytics for gyms in Addis Ababa.</sub><br/>
@@ -49,13 +54,13 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <sub>Real estate property management software.</sub><br/>
       <a href="https://www.bayanlux.com/">Live</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <b><a href="https://carllabs.cc/">Carllabs</a></b><br/>
       <sub>A research and development lab.</sub><br/>
       <a href="https://carllabs.cc/">Live</a>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <b><a href="https://abdull-kudus.github.io/numpy-cnn-digits/">NumPy CNN</a></b><br/>
       <sub>Convolutional network from scratch in NumPy. Draw a digit and watch it classify.</sub><br/>
@@ -66,13 +71,13 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <sub>Variational autoencoder from scratch in NumPy with a latent-space explorer.</sub><br/>
       <a href="https://abdull-kudus.github.io/numpy-vae-digits/">Live</a> · <a href="https://github.com/Abdull-Kudus/numpy-vae-digits">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <b><a href="https://github.com/Abdull-Kudus/numpy-tinygpt">NumPy TinyGPT</a></b><br/>
       <sub>GPT-style transformer from scratch in NumPy, every backward pass written by hand.</sub><br/>
       <a href="https://github.com/Abdull-Kudus/numpy-tinygpt">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <b><a href="https://github.com/Abdull-Kudus/task_mate">Task Mate</a></b><br/>
       <sub>Offline-first Flutter task manager with SLA tracking for teams.</sub><br/>
@@ -83,11 +88,15 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <sub>Flutter app that turns Mobile Money history into a Credit Passport score lenders can use.</sub><br/>
       <a href="https://github.com/Abdull-Kudus/staki-mobile">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <b><a href="https://github.com/Abdull-Kudus/sema">Sema</a></b><br/>
       <sub>Campus incident reporting for ALU students, with real-time updates. Flutter and Firebase.</sub><br/>
       <a href="https://github.com/Abdull-Kudus/sema">Code</a>
     </td>
+    <td width="33%"></td>
+    <td width="33%"></td>
   </tr>
 </table>
 
