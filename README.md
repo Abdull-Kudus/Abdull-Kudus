@@ -95,8 +95,16 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <sub>Campus incident reporting for ALU students, with real-time updates. Flutter and Firebase.</sub><br/>
       <a href="https://github.com/Abdull-Kudus/sema">Code</a>
     </td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Abdull-Kudus/urban-mobility-data-explorer">Urban Mobility Explorer</a></b><br/>
+      <sub>Interactive dashboard for NYC taxi trip data. Flask, PostgreSQL and Chart.js.</sub><br/>
+      <a href="https://github.com/Abdull-Kudus/urban-mobility-data-explorer">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://abdull-kudus.github.io/frontend-web-dev-summative-Abdul-Kudus-Zakaria-Mukhtaru/">Student Finance Tracker</a></b><br/>
+      <sub>Accessible, responsive expense tracker in vanilla JavaScript with regex validation.</sub><br/>
+      <a href="https://abdull-kudus.github.io/frontend-web-dev-summative-Abdul-Kudus-Zakaria-Mukhtaru/">Live</a> · <a href="https://github.com/Abdull-Kudus/frontend-web-dev-summative-Abdul-Kudus-Zakaria-Mukhtaru">Code</a>
+    </td>
   </tr>
 </table>
 
