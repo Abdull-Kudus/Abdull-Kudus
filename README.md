@@ -19,9 +19,52 @@ However, what truly sets me apart is my innate desire to solve complex problems 
 
 
 ### Projects worked on
-- [Carllabs](https://carllabs.cc///)
-- [Bayanlux](https://www.bayanlux.com/)
-- [Credit Score](https://credit-score-4a1w-wheat.vercel.app/)
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b><a href="https://akuafo-voice.onrender.com">Akuafo Voice</a></b><br/>
+      <sub>Voice farming assistant: ask in Twi or Dagbani, hear the answer back. FastAPI, React, Khaya AI.</sub><br/>
+      <a href="https://akuafo-voice.onrender.com">Live</a> · <a href="https://github.com/Abdull-Kudus/akuafo-voice">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://credit-score-4a1w-wheat.vercel.app/">Credit Score</a></b><br/>
+      <sub>Credit scores from Mobile Money transactions for informal workers and small businesses.</sub><br/>
+      <a href="https://credit-score-4a1w-wheat.vercel.app/">Live</a> · <a href="https://github.com/Abdull-Kudus/Credit-Score">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://www.bayanlux.com/">Bayanlux</a></b><br/>
+      <sub>Real estate property management software.</sub><br/>
+      <a href="https://www.bayanlux.com/">Live</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <b><a href="https://abdull-kudus.github.io/numpy-cnn-digits/">NumPy CNN</a></b><br/>
+      <sub>Convolutional network from scratch in NumPy. Draw a digit and watch it classify.</sub><br/>
+      <a href="https://abdull-kudus.github.io/numpy-cnn-digits/">Live</a> · <a href="https://github.com/Abdull-Kudus/numpy-cnn-digits">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://abdull-kudus.github.io/numpy-vae-digits/">NumPy VAE</a></b><br/>
+      <sub>Variational autoencoder from scratch in NumPy with a latent-space explorer.</sub><br/>
+      <a href="https://abdull-kudus.github.io/numpy-vae-digits/">Live</a> · <a href="https://github.com/Abdull-Kudus/numpy-vae-digits">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Abdull-Kudus/numpy-tinygpt">NumPy TinyGPT</a></b><br/>
+      <sub>GPT-style transformer from scratch in NumPy, every backward pass written by hand.</sub><br/>
+      <a href="https://github.com/Abdull-Kudus/numpy-tinygpt">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <b><a href="https://carllabs.cc/">Carllabs</a></b><br/>
+      <sub>A research and development lab.</sub><br/>
+      <a href="https://carllabs.cc/">Live</a>
+    </td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 
 
