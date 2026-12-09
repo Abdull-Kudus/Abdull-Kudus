@@ -78,8 +78,16 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <sub>Offline-first Flutter task manager with SLA tracking for teams.</sub><br/>
       <a href="https://github.com/Abdull-Kudus/task_mate">Code</a>
     </td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Abdull-Kudus/staki-mobile">Staki Fund</a></b><br/>
+      <sub>Flutter app that turns Mobile Money history into a Credit Passport score lenders can use.</sub><br/>
+      <a href="https://github.com/Abdull-Kudus/staki-mobile">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Abdull-Kudus/sema">Sema</a></b><br/>
+      <sub>Campus incident reporting for ALU students, with real-time updates. Flutter and Firebase.</sub><br/>
+      <a href="https://github.com/Abdull-Kudus/sema">Code</a>
+    </td>
   </tr>
 </table>
 
