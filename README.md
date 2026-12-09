@@ -101,9 +101,9 @@ However, what truly sets me apart is my innate desire to solve complex problems 
       <a href="https://github.com/Abdull-Kudus/urban-mobility-data-explorer">Code</a>
     </td>
     <td width="33%" valign="top">
-      <b><a href="https://abdull-kudus.github.io/frontend-web-dev-summative-Abdul-Kudus-Zakaria-Mukhtaru/">Student Finance Tracker</a></b><br/>
-      <sub>Accessible, responsive expense tracker in vanilla JavaScript with regex validation.</sub><br/>
-      <a href="https://abdull-kudus.github.io/frontend-web-dev-summative-Abdul-Kudus-Zakaria-Mukhtaru/">Live</a> · <a href="https://github.com/Abdull-Kudus/frontend-web-dev-summative-Abdul-Kudus-Zakaria-Mukhtaru">Code</a>
+      <b><a href="https://github.com/Abdull-Kudus/momo-sms-analytics">MoMo SMS Analytics</a></b><br/>
+      <sub>ETL pipeline that turns Mobile Money SMS (XML) into a relational database, REST API and charts.</sub><br/>
+      <a href="https://github.com/Abdull-Kudus/momo-sms-analytics">Code</a>
     </td>
   </tr>
 </table>
