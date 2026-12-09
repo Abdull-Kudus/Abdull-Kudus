@@ -40,9 +40,9 @@ However, what truly sets me apart is my innate desire to solve complex problems 
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <b><a href="https://fitsync-app.vercel.app">FitSync</a></b><br/>
+      <b><a href="https://fitsync-frontend-zcz8.onrender.com/">FitSync</a></b><br/>
       <sub>Gym management platform: members, staff, payments and analytics for gyms in Addis Ababa.</sub><br/>
-      <a href="https://fitsync-app.vercel.app">Live</a> · <a href="https://github.com/Abdull-Kudus/fitsync">Code</a>
+      <a href="https://fitsync-frontend-zcz8.onrender.com/">Live</a> · <a href="https://github.com/Abdull-Kudus/fitsync">Code</a>
     </td>
     <td width="33%" valign="top">
       <b><a href="https://www.bayanlux.com/">Bayanlux</a></b><br/>
